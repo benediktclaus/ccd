@@ -1,0 +1,12 @@
+[package]
+name = "ccd"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Benedikt Claus"]
+license = "MIT"
+description = "CBT Case Conceptualization Diagrams"
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
