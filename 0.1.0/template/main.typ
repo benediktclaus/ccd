@@ -1,0 +1,46 @@
+#import "@local/ccd:0.1.0": *
+
+#show: pb-ccd.with(
+  lebensgeschichte: [],
+  grundannahmen: [],
+  annahmen: [],
+  kompensationsstrategien: [],
+  sit-1: [],
+  ged-1: [],
+  bed-1: [],
+  gef-1: [],
+  ver-1: [],
+  sit-2: [],
+  ged-2: [],
+  bed-2: [],
+  gef-2: [],
+  ver-2: [],
+  sit-3: [],
+  bed-3: [],
+  ged-3: [],
+  gef-3: [],
+  ver-3: [],
+)
+
+
+#show: sb-ccd.with(
+  lebensgeschichte: [],
+  grundannahmen: [],
+  annahmen: [],
+  kompensationsstrategien: [],
+  sit-1: [],
+  ged-1: [],
+  bed-1: [],
+  gef-1: [],
+  ver-1: [],
+  sit-2: [],
+  ged-2: [],
+  bed-2: [],
+  gef-2: [],
+  ver-2: [],
+  sit-3: [],
+  ged-3: [],
+  bed-3: [],
+  gef-3: [],
+  ver-3: [],
+)
