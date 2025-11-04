@@ -11,6 +11,7 @@
 
 // The Document Itself
 #let pb-ccd(
+  patient: [],
   lebensgeschichte: [],
   grundannahmen: [],
   annahmen: [],
@@ -36,9 +37,9 @@
   set text(font: "Roboto", size: 10pt)
   set page(
     margin: 10mm,
-    header: [
+        header: [
       #set align(right)
-      *Patient: A 07 08 64*
+      #text("Patient: " + patient, weight: "semibold")
     ],
     footer: [
       #set align(center)
@@ -105,6 +106,7 @@
 
 
 #let sb-ccd(
+  patient: [],
   lebensgeschichte: [],
   grundannahmen: [],
   annahmen: [],
@@ -130,9 +132,9 @@
   set text(font: "Roboto", size: 10pt)
   set page(
     margin: 10mm,
-    header: [
+        header: [
       #set align(right)
-      *Patient: A 07 08 64*
+      #text("Patient: " + patient, weight: "semibold")
     ],
     footer: [
       #set align(center)
